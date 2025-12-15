@@ -1,0 +1,37 @@
+body 
+{
+	background-color: lightskyblue;
+}
+h1
+{
+	color: blue;
+	background-color: yellow;
+	border: 3px dotted seagreen;
+	font-family: Verdana;
+}
+h3
+{
+	color: darkred;
+	background-color: lightgoldenrodyellow;
+	font-family: Papyrus;
+	text-align: center;
+}
+p 
+{
+	color: hotpink;
+	text-align: right;
+}
+table, tr, td, th 
+{
+	border: 3px solid purple;
+	border-collapse: collapse;
+}
+th 
+{
+	background-color: black;
+	color: white;
+}
+tr:hover 
+{
+	background-color: greenyellow;
+}

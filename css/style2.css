@@ -1,0 +1,15 @@
+body
+{
+    background-color: lightblue;
+    border: 3px solid deeppink;
+}
+h1 
+{
+    color: rebeccapurple;
+    font-family: Verdana;
+}
+h3 
+{
+    color: palevioletred;
+    font-family: Papyrus;
+}
